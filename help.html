@@ -1,4 +1,4 @@
-[<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -207,6 +207,13 @@
       background: #e000e0;
     }
 
+    .cta-row {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
     .help-video-wrapper {
       display: none;
       margin-top: 16px;
@@ -312,21 +319,21 @@
        
 
       <div class="order-item">
-        <button class="order-button" type="button" onclick="toggleOrderForm('form-live-studio')">
+        <button class="order-button" type="button" onclick="toggleOrderForm('form-live-studio-personalized')">
           <span>Live Personalized Studio Session (30 Min)</span>
           <span class="price-tag">$1000</span>
         </button>
         <p class="order-description">
          It's the live studio, plus you get to have it your way. Be sure to add details to your order. An in-person 30-minute private personalized performance at a secure location with both performers. Includes costume setup, drinks, and hospitality. Requires 24-hour advance booking.
         </p>
-        <div id="form-live-studio" class="order-form-wrapper">
+        <div id="form-live-studio-personalized" class="order-form-wrapper">
           <form action="https://formsubmit.co/justlilome2001@gmail.com" method="POST" class="order-form">
             <input type="hidden" name="_subject" value="New Live Studio Request ($1000)">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
 
             <label for="live-name">Your Name</label>
-            <input id="live-name" type="text"
+            <input id="live-name" type="text">
                <label for="live-email">Your Email</label>
             <input id="live-email" type="email" name="Email" required>
 
@@ -348,14 +355,14 @@
       <div class="order-item">
         <button class="order-button" type="button" onclick="toggleOrderForm('form-facetime')">
           <span>FaceTime Quick Connect (10 Min)</span>
-          <span class="price-tag">$45</span>
+          <span class="price-tag">$90</span>
         </button>
         <p class="order-description">
           A quick 10-minute real-time connection via FaceTime. Choice of single performer or duo.
         </p>
         <div id="form-facetime" class="order-form-wrapper">
           <form action="https://formsubmit.co/justlilome2001@gmail.com" method="POST" class="order-form">
-            <input type="hidden" name="_subject" value="New FaceTime Request ($45)">
+            <input type="hidden" name="_subject" value="New FaceTime Request ($90)">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
 
@@ -387,14 +394,14 @@
       <div class="order-item">
         <button class="order-button" type="button" onclick="toggleOrderForm('form-live-zoom')">
           <span>Live Video Session via Zoom (20 Min)</span>
-          <span class="price-tag">$140</span>
+          <span class="price-tag">$240</span>
         </button>
         <p class="order-description">
           A 20-minute live interactive session over Zoom with both performers.
         </p>
         <div id="form-live-zoom" class="order-form-wrapper">
           <form action="https://formsubmit.co/justlilome2001@gmail.com" method="POST" class="order-form">
-            <input type="hidden" name="_subject" value="New Live Zoom Request ($140)">
+            <input type="hidden" name="_subject" value="New Live Zoom Request ($240)">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
 
@@ -429,7 +436,7 @@
         </p>
         <div id="form-solo-video" class="order-form-wrapper">
           <form action="https://formsubmit.co/justlilome2001@gmail.com" method="POST" class="order-form">
-            <input type="hidden" name="_subject" value="New Solo Custom Video ($150)">
+            <input type="hidden" name="_subject" value="New Solo Custom Video ($250)">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
 
@@ -486,14 +493,14 @@
       <div class="order-item">
         <button class="order-button" type="button" onclick="toggleOrderForm('form-photos')">
           <span>Personalized Photo Set (5 Photos)</span>
-          <span class="price-tag">$50</span>
+          <span class="price-tag">$85</span>
         </button>
         <p class="order-description">
           5 custom high-resolution photos based on your requested theme, outfit, or poses.
         </p>
         <div id="form-photos" class="order-form-wrapper">
           <form action="https://formsubmit.co/justlilome2001@gmail.com" method="POST" class="order-form">
-            <input type="hidden" name="_subject" value="New Photo Set Order ($50)">
+            <input type="hidden" name="_subject" value="New Photo Set Order ($85)">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
 
@@ -552,8 +559,8 @@
   
 
     <!-- Video Section -->
-    <video controls width="600">
-        <source src="" type="video/mp4">
+    <video id="preview-video" controls width="600" preload="metadata">
+        <source src="https://raw.githubusercontent.com/Justlilome/feet-fetish/main/20261004_234142_0000.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
 
@@ -576,7 +583,7 @@
       <h2 class="idea-title">Just a Quick Look...</h2>
       <div class="idea-card" style="max-width: 400px; margin: 0 auto;">
         <video class="idea-video" controls loop playsinline preload="metadata">
-  <source src="/xxxxx" type="xxxxx">
+  <source src="/headjob.mp4" type="video/mp4">
   Your browser does not support HTML5 video.
 </video>
 
@@ -592,26 +599,15 @@
 
       <div id="help-video-wrapper" class="help-video-wrapper">
         <br>
-      
         <a class="cta" href="index.html">⟵ Back to Home</a>
+      </div>
+
       <div class="cta-row">
-      <a
-        class="cta"
-        href="mailto:justlilome2001@gmail.com?subject=Custom%20Petite%20Feet%20Request"
-      >
-        Request custom content
-      </a>
-
-      <a class="cta" href="help.html">
-        Look Inside
-
-        <div class="cta-row">
-  <a class="cta" href="termsofservice.html">Termsofservice</a>
-  <a class="cta" href="privacy.html">Privacy</a>
-  <a class="cta" href="contact.html">Contact</a>
-      </a>
+        <a class="cta" href="terms.html">Terms</a>
+        <a class="cta" href="privacy.html">Privacy</a>
+        <a class="cta" href="contact.html">Contact</a>
+      </div>
     </div>
-  </div>
+    </div>
 </body>
 </html>
-
